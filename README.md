@@ -10,6 +10,25 @@ The dashboard uses a dark "placement command center" design with a custom visual
 
 ---
 
+## Screenshots
+
+### Command Center
+![Command Center](screenshots/01-command-center.png)
+
+### Predict Student
+![Predict Student](screenshots/02-predict-student.png)
+
+### Analytics
+![Analytics](screenshots/03-analytics.png)
+
+### Model Lab
+![Model Lab](screenshots/04-model-lab.png)
+
+### SQL Studio
+![SQL Studio](screenshots/05-sql-studio.png)
+
+---
+
 ## Highlights
 
 - **Command Center** — cohort KPIs, placement rate by branch, placement drivers, package distribution, skill-premium scatter and a live prediction log.
@@ -111,6 +130,7 @@ If `data/placement.db`, `models/placement_model.joblib` or `artifacts/metrics.js
 ├── PRIVACY_POLICY.md           # Privacy Policy
 ├── COOKIE_POLICY.md            # Cookie Policy
 ├── CONTACT.md                  # Contact details
+├── screenshots/                # App UI screenshots used in this README
 ├── .streamlit/
 │   └── config.toml             # Dark theme and server settings
 ├── src/
@@ -289,6 +309,7 @@ For permission requests, see [CONTACT.md](CONTACT.md).
 - [Privacy Policy](PRIVACY_POLICY.md)
 - [Cookie Policy](COOKIE_POLICY.md)
 - [Contact Us](CONTACT.md)
+- **Email:** [kalashgite220@gmail.com](mailto:kalashgite220@gmail.com)
 
 ---
 
