@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local tooling and secrets
+.freebuff/
+.streamlit/secrets.toml
+.vscode/
+.idea/
+
+# Archives and builds
+*.zip
+dist/
+
+# OS files and logs
+.DS_Store
+Thumbs.db
+*.log

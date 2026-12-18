@@ -1,0 +1,30 @@
+Copyright (c) 2026 Kalash Gite
+All rights reserved.
+
+PROPRIETARY NOTICE
+
+This repository and its contents — including the source code, documentation, data
+files, generated datasets, model artifacts, visual design, graphics, and written
+content (the "Project") — are the property of the copyright holder.
+
+No license or other right is granted to any person except under a separate
+written agreement with the copyright holder. Without prior written permission
+from the copyright holder, you may not:
+
+1. copy, reproduce, or mirror the Project or any substantial part of it;
+2. modify, adapt, translate, or create derivative works from the Project;
+3. distribute, publish, sublicense, sell, rent, or otherwise make the Project
+   available to any third party;
+4. use the Project or any part of it for commercial purposes; or
+5. remove or alter this notice or any other proprietary notice.
+
+Third-party components used by the Project (such as Python packages and web
+fonts) remain under their own licenses and are not claimed by this notice.
+
+THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM THE USE OF THE PROJECT.
+
+For permission requests, contact the copyright holder.
